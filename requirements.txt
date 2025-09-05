@@ -1,0 +1,9 @@
+requests
+python-dotenv
+openai
+crewai
+crewai_tools
+pydantic
+trafilatura
+beautifulsoup4
+langchain-community
